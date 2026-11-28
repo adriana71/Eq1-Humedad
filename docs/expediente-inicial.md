@@ -151,3 +151,28 @@ Los principales grupos beneficiados que identificamos son:
 
 5.- Mane, S., Das, N., Singh, G., Cosh, M., & Dong, Y. (2024). Advancements in dielectric soil moisture sensor calibration: A comprehensive review of methods and techniques. Computers and Electronics in Agriculture, 218, Article 108686. https://doi.org/10.1016/j.compag.2024.108686
 
+## 14. Convención de nomenclatura de archivos.
+
+Como equipo, establecemos una convención para nombrar los archivos incorporados al repositorio, utilizando nombres descriptivos en español, escritos en minúsculas y con palabras separadas por guiones medios.
+
+**Formato general:** 
+
+Descripción-del-contenido-version.extensión
+
+**Reglas:**
+
+- Los nombres deben describir claramente el contenido del archivo.
+
+- Se utilizarán únicamente letras minúsculas, números y guiones medios.
+
+- No se permitirán espacios, acentos ni caracteres especiales.
+
+- Se conservará la extensión original del archivo.
+
+- Las versiones se identificarán mediante números consecutivos (v01, v02, etc.).
+
+- Se evitarán nombres ambiguos como «final», «final2» o «nuevo».
+
+- El archivo README.md conservará su nombre convencional para facilitar su identificación en GitHub
+
+Esta convención será utilizada por todos los integrantes para mantener el repositorio organizado, facilitar la identificación de documentos y asegurar la consistencia en la gestión de archivos.
