@@ -1,0 +1,8 @@
+## Bitácora de decisiones
+
+| Fecha | ¿Qué decidimos? | ¿Por qué? | ¿Quiénes participaron? |
+|---|---|---|---|
+| DD/MM/AAAA | Continuar con el desarrollo de un sensor óptico de humedad basado en reflexión infrarroja, integrado a un sistema IoT para monitorear humedad y temperatura en invernaderos. | Se identificó la necesidad de monitorear las condiciones de los cultivos de manera continua e individual. Además, el proyecto permite desarrollar una alternativa de medición menos invasiva y aplicar conocimientos adquiridos durante la carrera. | Diego Alejandro Barrera Godínez, José Manuel Mosqueda Ramírez, Miguel Enrique Párraga Rodríguez y Juan Pablo Tamayo Hernández. |
+| DD/MM/AAAA | Establecer cuatro roles principales para distribuir las responsabilidades del equipo: coordinación, documentación, seguimiento en GitHub y calidad y recursos. | Para organizar el trabajo, distribuir las actividades de acuerdo con los intereses de cada integrante y facilitar el seguimiento de los avances del proyecto. | Diego Alejandro Barrera Godínez, José Manuel Mosqueda Ramírez, Miguel Enrique Párraga Rodríguez y Juan Pablo Tamayo Hernández. |
+| DD/MM/AAAA | Utilizar GitHub Issues y Pull Requests como medios oficiales para documentar avances, dudas y retroalimentación, además de registrar las actividades en el proyecto de GitHub. | Para mantener un seguimiento organizado de las tareas, asignar responsables y fechas límite, y conservar evidencia de los avances y acuerdos del equipo. | Diego Alejandro Barrera Godínez, José Manuel Mosqueda Ramírez, Miguel Enrique Párraga Rodríguez y Juan Pablo Tamayo Hernández. |
+
